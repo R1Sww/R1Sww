@@ -1,0 +1,65 @@
+<div align="center">
+
+# Rispy
+
+**Разработка приложений для Windows · C++20 · графика и системный код**
+
+[![GitHub](https://img.shields.io/badge/GitHub-R1Sww-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/R1Sww)
+[![HYLENT](https://img.shields.io/badge/проект-HYLENT%200.4.0-2ea043?style=flat-square&logo=windows&logoColor=white)](https://github.com/R1Sww/Hylent)
+[![Windows](https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white)](#)
+
+</div>
+
+---
+
+Привет! Я **Rispy** — разрабатываю проекты для Windows: от пользовательских утилит до системного и графического кода. Мне интересны производительность, аккуратные интерфейсы и надёжная работа с памятью и графикой.
+
+## Сейчас в работе
+
+### HYLENT 0.4.0
+
+**Внешний компаньон для Counter-Strike 2 (out-of-process).** Отдельное приложение с собственным оверлеем **Direct2D + DirectComposition + Direct3D 11**, без инъекций в игру. Все записи проходят через guarded write-gate.
+
+- 8-вкладочное матовое меню, бинды и профили настроек
+- ESP, радар, 3D-чамсы с кэшем геометрии, glow и key overlay
+- аимбот, BVH-триггер, Auto-wall, helper гранат, BHOP и другие функции движения
+
+**Стек:** C++20 · Win32 · Direct2D · Direct3D 11 · DirectComposition · CMake · MSVC
+
+[![Репозиторий](https://img.shields.io/badge/репозиторий-HYLENT-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/R1Sww/Hylent)
+[![Релиз](https://img.shields.io/badge/релиз-v0.4.0-2ea043?style=flat-square)](https://github.com/R1Sww/Hylent/releases/tag/v0.4.0)
+
+> Исходный код HYLENT приватен и открывается по приглашению. Используйте проект только на локальных серверах с ботами.
+
+## Другие проекты
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### V-Route
+
+Windows-приложение для запуска выбранных программ через уже работающий локальный прокси. Поддерживает HTTP, HTTPS, SOCKS4 и SOCKS5, не меняет системный прокси и не устанавливает драйверы.
+
+**Python · Windows**
+
+[Открыть репозиторий](https://github.com/R1Sww/V-Route)
+
+</td>
+<td width="50%" valign="top">
+
+### MSHelper
+
+Портативный настольный помощник для работы с MasterSCADA: пользовательские настройки, история и статистика хранятся локально, установка Python не требуется.
+
+**Python · Windows**
+
+[Открыть репозиторий](https://github.com/R1Sww/MShelper)
+
+</td>
+</tr>
+</table>
+
+## Инструменты
+
+`C++20` · `Python` · `Win32 API` · `Direct2D` · `Direct3D 11` · `DirectComposition` · `CMake` · `Git` · `PowerShell`
