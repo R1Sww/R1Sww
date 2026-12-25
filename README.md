@@ -5,7 +5,7 @@
 **Разработка приложений для Windows · C++20 · графика и системный код**
 
 [![GitHub](https://img.shields.io/badge/GitHub-R1Sww-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/R1Sww)
-[![HYLENT](https://img.shields.io/badge/проект-HYLENT%200.4.0-2ea043?style=flat-square&logo=windows&logoColor=white)](https://github.com/R1Sww/Hylent)
+[![HYLENT](https://img.shields.io/badge/проект-HYLENT%200.6.2-2ea043?style=flat-square&logo=windows&logoColor=white)](https://github.com/R1Sww/Hylent)
 [![Windows](https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=flat-square&logo=windows&logoColor=white)](#)
 
 </div>
@@ -16,18 +16,23 @@
 
 ## Сейчас в работе
 
-### HYLENT 0.4.0
+### HYLENT 0.6.2
 
 **Внешний компаньон для Counter-Strike 2 (out-of-process).** Отдельное приложение с собственным оверлеем **Direct2D + DirectComposition + Direct3D 11**, без инъекций в игру. Все записи проходят через guarded write-gate.
 
-- 8-вкладочное матовое меню, бинды и профили настроек
-- ESP, радар, 3D-чамсы с кэшем геометрии, glow и key overlay
-- аимбот, BVH-триггер, Auto-wall, helper гранат, BHOP и другие функции движения
+- 8-вкладочное матовое меню, бинды и профили настроек; рабочий `ui_scale`, явные диапазоны и русские подписи
+- ESP, радар, 3D-чамсы (quarter-res bloom, полупрозрачные одним проходом), glow и key overlay
+- переписанный антисмок: блокировка `m_bSmokeEffectSpawned` в полёте, ownership и read-back
+- объёмный дым (R=187, H=145), огонь `C_Inferno` с маской горения, ростом и затуханием (найдена и исправлена живая C_Inferno)
+- единый симулятор гранат: helper, predict и lineups с гравитацией 0.4, силой броска, скоростью игрока и статическими коллизиями
+- аимбот, BVH-триггер, Auto-wall, BHOP и другие функции движения
+- 0.5.1: усилена безопасность recovery/process/reader; таблица оффсетов 118 полей, провенанс дампов
+- 0.6.x: реальные live-проверки glow, helper-траектории, огня; QPC-профиль `[qpc]`; idle-backoff input/visuals
 
 **Стек:** C++20 · Win32 · Direct2D · Direct3D 11 · DirectComposition · CMake · MSVC
 
 [![Репозиторий](https://img.shields.io/badge/репозиторий-HYLENT-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/R1Sww/Hylent)
-[![Релиз](https://img.shields.io/badge/релиз-v0.4.0-2ea043?style=flat-square)](https://github.com/R1Sww/Hylent/releases/tag/v0.4.0)
+[![Релиз](https://img.shields.io/badge/релиз-v0.6.2-2ea043?style=flat-square)](https://github.com/R1Sww/Hylent/releases/tag/v0.6.2)
 
 > Исходный код HYLENT приватен и открывается по приглашению. Используйте проект только на локальных серверах с ботами.
 
